@@ -1,0 +1,19 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state files (sensitive)
+*.tfstate
+*.tfstate.*
+
+# Variable files (may contain secrets)
+*.tfvars
+
+# Terraform lock file (optional to ignore)
+.terraform.lock.hcl
+
+# Logs
+crash.log
+
+# OS files
+.DS_Store
+Thumbs.db
